@@ -1,0 +1,13 @@
+{
+  "name": "w4-game-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API سرورهای آنلاین بازی جنگ جهانی روی Postgres",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "STORE=memory node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "pg": "^8.13.0" }
+}
